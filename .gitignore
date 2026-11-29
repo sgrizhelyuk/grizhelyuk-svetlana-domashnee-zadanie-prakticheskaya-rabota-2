@@ -1,0 +1,8 @@
+# JetBrains IDE (IntelliJ IDEA, PyCharm, DataGrip)
+.idea/
+*.iml
+out/
+
+# OS
+.DS_Store
+Thumbs.db
